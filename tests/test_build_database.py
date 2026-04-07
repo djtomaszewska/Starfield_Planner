@@ -1,6 +1,6 @@
 import pandas as pd
 import pytest
-from src.utils.build_database import build_database
+from src.utils.build_database import process_files
 from pathlib import Path
 
 def test_process_files_creates_combined_csv(mock_data_structure):
@@ -20,7 +20,7 @@ def test_process_files_creates_combined_csv(mock_data_structure):
     }).to_csv(raw_dir / "sol.csv", index=False)
     
     # Act
-    from src.utils.build_database import process_files
+    
     process_files(
         raw_dir=raw_dir,
         output_path=mock_data_structure["output"],
