@@ -1,0 +1,12 @@
+name,type,parent_body,resources,gravity
+Jemison,Planet,None,H2O;Cl;Pb;Ar,1.00
+Kurtz,Moon,Jemison,He-3;Al;Fe,0.12
+Bondar,Planet,None,H2O;Cl;Pb;W;xF4,0.37
+Gagarin,Planet,None,H2O;Cl;Pb;SiH3Cl,0.89
+Olivas,Planet,None,H2O;Ar;xF4,1.45
+Chawla,Moon,Olivas,H2O;Cu;F,0.28
+Hawley,Moon,Olivas,H2O;Ni;Pb;Co,0.11
+Lovell,Moon,Olivas,H2O;Ni;Fe;Co,0.11
+Voss,Moon,Olivas,H2O;Ni;Pb;Co;W;Dy,0.11
+Zamka,Moon,Olivas,H2O;Ni;Pb;Co;Cu;F,0.11
+Rigel A,Planet,None,He-3;Al;Fe,0.65
