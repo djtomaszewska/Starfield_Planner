@@ -28,7 +28,7 @@ def process_files(raw_dir: Path, output_path: Path, elements_path: Path):
             resources = row['resources'].split(';')
             for res in resources:
                 if res not in valid_symbols:
-                    print(f"ALERT: Unknown resource '{res}' on {row['name']} ({system_name})")
+                    print(f"WARNING: Unknown resource '{res}' on {row['name']} ({system_name})")
         
         all_systems.append(df)
     if not all_systems:
